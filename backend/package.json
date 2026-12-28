@@ -1,0 +1,38 @@
+{
+  "name": "course-registration-api",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run --dir tests/unit",
+    "dev": "tsx watch local/server.ts",
+    "setup:local": "tsx scripts/setup-local.ts",
+    "test:integration": "vitest run --dir tests/integration",
+    "typecheck": "tsc --noEmit",
+    "synth": "cdk synth --quiet",
+    "deploy": "cdk deploy",
+    "seed:aws": "tsx scripts/seed-aws.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/client-secrets-manager": "^3.1197.0",
+    "@aws-sdk/lib-dynamodb": "^3.1197.0",
+    "@aws-sdk/util-dynamodb": "^3.996.11",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.166",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.19.43",
+    "aws-cdk": "^2.1149.0",
+    "aws-cdk-lib": "^2.279.0",
+    "aws-sdk-client-mock": "^4.1.0",
+    "constructs": "^10.8.1",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "private": true
+}
